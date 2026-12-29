@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 Hello There!
 haii it's me Denz >.<<br>lagi belajar vibe coding & eksplor hal-hal baru.
 
 
